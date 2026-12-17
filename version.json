@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://github.com/doosupchung/hud/releases/download/v1.0/HUD.apk",
-  "apkSha256": "b8507948b068d7a62cf3e908e271bfeb0a4f16b847348e47b64ac14ae6194c5c",
-  "notes": "첫 배포",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/doosupchung/hud/releases/download/v1.0.1/HUD.apk",
+  "apkSha256": "5bdfac3d40cfd194bedb7b084657d73a0590aa298012abb1e46c51c780c2a622",
+  "notes": "곡 제목 정규화, 다른 곡 가사 차단, 백엔드 설정 UI 숨김",
   "minSupportedVersionCode": 1
 }
