@@ -1,0 +1,8 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/doosupchung/hud/releases/download/v1.0/HUD.apk",
+  "apkSha256": "b8507948b068d7a62cf3e908e271bfeb0a4f16b847348e47b64ac14ae6194c5c",
+  "notes": "첫 배포",
+  "minSupportedVersionCode": 1
+}
